@@ -1,0 +1,2 @@
+import Link from "next/link";
+export default function NotFound(){return <main className="public-document"><Link href="/" className="brand brand-large">PassAll<span>.ng</span></Link><p className="eyebrow">404 · PAGE NOT FOUND</p><h1>That page isn't here.</h1><p className="document-lead">The link may have changed, or the page may still be in preparation.</p><Link href="/" className="button button-primary">Return to PassAll</Link></main>}
